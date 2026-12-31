@@ -5,6 +5,8 @@
 // @description  屏蔽知乎首页推荐流中标题包含指定关键词的卡片，并提供顶栏开关
 // @author       youngbest
 // @match        https://www.zhihu.com/
+// @downloadURL  https://raw.githubusercontent.com/youngbest/zhihu-title-keyword-filter/main/zhihu-title-keyword-filter.user.js
+// @updateURL    https://raw.githubusercontent.com/youngbest/zhihu-title-keyword-filter/main/zhihu-title-keyword-filter.user.js
 // @grant        none
 // @run-at       document-idle
 // @license      MIT
