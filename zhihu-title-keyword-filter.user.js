@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         知乎标题关键词屏蔽
 // @namespace    http://tampermonkey.net/
-// @version      0.1.0
+// @version      0.1.1
 // @description  屏蔽知乎首页推荐流中标题包含指定关键词的卡片，并提供顶栏开关
 // @author       youngbest
 // @match        https://www.zhihu.com/
